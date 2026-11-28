@@ -11,6 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Extract uploaded project ZIP if present
+        run: |
+          if [ -f "SurveyFlowUS-Android-Project.zip" ]; then
+            python3 -m zipfile -e SurveyFlowUS-Android-Project.zip .
+          fi
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
