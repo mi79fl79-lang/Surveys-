@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SurveyFlow US</string>
+    <string name="accessibility_service_desc">يقرأ أسئلة الاستبيان الظاهرة على الشاشة لعرض الإجابة المقترحة في الفقاعة العائمة فقط دون أي تدخل آلي.</string>
+</resources>
